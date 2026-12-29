@@ -1,0 +1,16 @@
+#!/bin/bash
+# Checks that macOS and Swift are ready, then runs set_desktop_icons.swift with the same arguments.
+set -u
+
+stop() { printf 'Error: %s\n' "$1" >&2; exit 3; }
+
+[ "$(uname -s)" = Darwin ] || stop "this only works on macOS."
+version="$(sw_vers -productVersion)"
+[ "${version%%.*}" -ge 14 ] || stop "macOS 14 or later is needed; this Mac has $version."
+# Ask xcode-select first: calling swift without the tools opens an install window
+if ! xcode-select -p >/dev/null 2>&1 || ! xcrun --find swift >/dev/null 2>&1; then
+  stop "Swift is missing. Install Apple's Command Line Tools with: xcode-select --install"
+fi
+
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+exec xcrun swift "$here/set_desktop_icons.swift" "$@"

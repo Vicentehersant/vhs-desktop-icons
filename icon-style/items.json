@@ -1,0 +1,11 @@
+[
+  { "name": "Principal",     "glyph": "star",             "preset": "ocean",    "alias": "true" },
+  { "name": "Portfolio",     "glyph": "briefcase",        "preset": "red",      "alias": "true" },
+  { "name": "Documentos",    "glyph": "file-text",        "preset": "navy",     "alias": "true" },
+  { "name": "Envios",        "glyph": "paper-plane-tilt", "preset": "emerald",  "alias": "true" },
+  { "name": "Inspiracion",   "glyph": "sparkle",          "preset": "iris",     "alias": "true" },
+  { "name": "Herramientas",  "glyph": "wrench",           "preset": "graphite", "alias": "true" },
+  { "name": "Estudio",       "glyph": "book-open",        "preset": "lime",     "alias": "false" },
+  { "name": "Temporada",     "glyph": "snowflake",        "preset": "gold",     "alias": "true" },
+  { "name": "En curso",      "glyph": "hammer",           "preset": "orange",   "alias": "true" }
+]

@@ -1,0 +1,5 @@
+.DS_Store
+*.swp
+*~
+/previews/
+/.vhs-desktop-icons-manifest

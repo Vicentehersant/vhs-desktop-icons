@@ -1,0 +1,11 @@
+{
+  "ocean":    { "top": "0096C7", "bottom": "0077B6", "glow": "48CAE4", "bar": "90E0EF" },
+  "red":      { "top": "E11D48", "bottom": "B91C1C", "glow": "FDA4AF", "bar": "FECDD3" },
+  "orange":   { "top": "F97316", "bottom": "EA580C", "glow": "FDBA74", "bar": "FFEDD5" },
+  "gold":     { "top": "EAB308", "bottom": "CA8A04", "glow": "FEF08A", "bar": "FEF9C3" },
+  "lime":     { "top": "84CC16", "bottom": "4D7C0F", "glow": "D9F99D", "bar": "ECFCCB" },
+  "emerald":  { "top": "10B981", "bottom": "0F766E", "glow": "A7F3D0", "bar": "D1FAE5" },
+  "navy":     { "top": "1E3A8A", "bottom": "172554", "glow": "93C5FD", "bar": "DBEAFE" },
+  "iris":     { "top": "A855F7", "bottom": "2563EB", "glow": "DDD6FE", "bar": "EDE9FE" },
+  "graphite": { "top": "71717A", "bottom": "52525B", "glow": "D4D4D8", "bar": "F4F4F5" }
+}
